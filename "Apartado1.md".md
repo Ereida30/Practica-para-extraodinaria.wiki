@@ -1,0 +1,4 @@
+# Destinos
+**Panamá**
+**Colombia**
+**Brasil**
